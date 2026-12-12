@@ -1,0 +1,147 @@
+{
+  "tool": "spotcheck/0.1",
+  "generatedAt": "2026-12-12T11:04:19.488Z",
+  "sampleSize": 20,
+  "skipped": [],
+  "nodes": {
+    "https://cawnest.com": {
+      "origin": "https://cawnest.com",
+      "state": "consistent",
+      "checkedAt": "2026-12-12T11:04:09.975Z",
+      "clientVersion": "97cd13f3+dirty",
+      "builtAt": "2026-12-11T05:37:40.241Z",
+      "manifestHash": "2f92545374a655bade7c55c929f99afd2a884747643addabf7903676564a5f9a",
+      "fileCount": 359,
+      "checked": 35,
+      "counts": {
+        "matched": 35,
+        "mismatched": 0,
+        "missing": 0,
+        "errored": 0
+      },
+      "complete": true,
+      "indexHtml": "exact",
+      "versionChanged": false,
+      "externalScripts": [
+        "https://fonts.googleapis.com/css2"
+      ],
+      "problems": [],
+      "history": [
+        {
+          "at": "2026-12-11T20:51:10.731Z",
+          "clientVersion": "97cd13f3+dirty",
+          "manifestHash": "2f92545374a655bade7c55c929f99afd2a884747643addabf7903676564a5f9a"
+        }
+      ]
+    },
+    "https://lab.tencaw-node.com": {
+      "origin": "https://lab.tencaw-node.com",
+      "state": "inconsistent",
+      "checkedAt": "2026-12-12T11:04:11.963Z",
+      "clientVersion": "83b2f4726+dirty",
+      "builtAt": "2026-12-11T10:31:22.764Z",
+      "manifestHash": "d8fd93ebbe7ecf99ca088f23792bbfee0603ef7ea5c5aa8b28a2dea32e94bb79",
+      "fileCount": 357,
+      "checked": 34,
+      "counts": {
+        "matched": 33,
+        "mismatched": 1,
+        "missing": 0,
+        "errored": 0
+      },
+      "complete": true,
+      "indexHtml": "different",
+      "versionChanged": false,
+      "externalScripts": [
+        "https://fonts.googleapis.com/css2"
+      ],
+      "problems": [
+        {
+          "path": "index.html",
+          "state": "different"
+        },
+        {
+          "path": "lab-notice.js",
+          "state": "unlisted"
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-11-14T01:31:14.186Z",
+          "clientVersion": "83393808+dirty",
+          "manifestHash": "afcbbb8ca14899d69b3c242ed039e79959cce8c529ee99626e86346d810060f7"
+        },
+        {
+          "at": "2026-11-15T15:39:29.348Z",
+          "clientVersion": "bb85bb74c+dirty",
+          "manifestHash": "f41a6cf3b565adf59d85e0a7a20eb4e97c2b1b6725dfcd666eda0ff8a62f98a8"
+        },
+        {
+          "at": "2026-11-22T19:38:10.439Z",
+          "clientVersion": "79d8f7749+dirty",
+          "manifestHash": "0c4b39ba1b4cbb93ead0484034716c1ec08c2acac2138388bfaa254111121b73"
+        },
+        {
+          "at": "2026-11-24T17:42:25.668Z",
+          "clientVersion": "30caf0a87+dirty",
+          "manifestHash": "ec65716aea35c3ebd9993367d04bc745ad0f3249cc2aeb332d640cae01d41806"
+        },
+        {
+          "at": "2026-11-26T15:14:10.365Z",
+          "clientVersion": "190d4e40f+dirty",
+          "manifestHash": "f40f35df150221d87ae3c4fbd4baea13f1df03d25862bf22f87f78c6f59ccb45"
+        },
+        {
+          "at": "2026-11-27T18:57:50.688Z",
+          "clientVersion": "054b118af+dirty",
+          "manifestHash": "597bc203e658f16480e83e84b3b3b51c80d26d4304e2d3e06662d318249e57fc"
+        },
+        {
+          "at": "2026-12-02T10:50:36.026Z",
+          "clientVersion": "c33cbffa2+dirty",
+          "manifestHash": "4b8572845d086e187a6ef20e54118de1297eea35ec7034472b7fa1b328c272c4"
+        },
+        {
+          "at": "2026-12-05T17:57:26.229Z",
+          "clientVersion": "42cc23de5+dirty",
+          "manifestHash": "d457762016bb490f0d92eabdc7068889123b79b74be829b61b132e5c6c82e0ad"
+        },
+        {
+          "at": "2026-12-11T20:51:12.620Z",
+          "clientVersion": "83b2f4726+dirty",
+          "manifestHash": "d8fd93ebbe7ecf99ca088f23792bbfee0603ef7ea5c5aa8b28a2dea32e94bb79"
+        }
+      ]
+    },
+    "https://tencawffee.com": {
+      "origin": "https://tencawffee.com",
+      "state": "consistent",
+      "checkedAt": "2026-12-12T11:04:15.725Z",
+      "clientVersion": "50af6cc5+dirty",
+      "builtAt": "2026-09-30T06:52:44.431Z",
+      "manifestHash": "8bc99927c2b48f724cf8d2c2e92047e071a3496ecc8a3aab31406cb20b903e00",
+      "fileCount": 358,
+      "checked": 34,
+      "counts": {
+        "matched": 34,
+        "mismatched": 0,
+        "missing": 0,
+        "errored": 0
+      },
+      "complete": true,
+      "indexHtml": "exact",
+      "versionChanged": false,
+      "externalScripts": [
+        "https://fonts.googleapis.com/css2"
+      ],
+      "problems": [],
+      "history": [
+        {
+          "at": "2026-11-28T18:56:36.633Z",
+          "clientVersion": "50af6cc5+dirty",
+          "manifestHash": "8bc99927c2b48f724cf8d2c2e92047e071a3496ecc8a3aab31406cb20b903e00"
+        }
+      ]
+    }
+  }
+}
