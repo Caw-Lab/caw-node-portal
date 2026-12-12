@@ -1,0 +1,30 @@
+{
+ "schemaVersion": 1,
+ "kind": "caw-archive-status",
+ "generatedAt": "2026-12-12T09:36:39.351Z",
+ "chain": "arbitrum-sepolia",
+ "archive": "0x3B526a24a740F8FD5Ed9688E109414Ec10786B8D",
+ "chainTime": 1797068199,
+ "graceSeconds": 21600,
+ "total": 28,
+ "counts": {
+  "finalized": 26,
+  "pendingInWindow": 1,
+  "pendingOverdue": 1,
+  "slashed": 0
+ },
+ "overdue": [
+  {
+   "id": 1,
+   "endCheckpoint": 16,
+   "overdueSeconds": 7664498
+  }
+ ],
+ "inWindow": [
+  {
+   "id": 28,
+   "endCheckpoint": 64,
+   "secondsLeft": 29689
+  }
+ ]
+}
